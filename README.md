@@ -93,6 +93,7 @@ A dedicated place for cool Web client side tools.
 
  * [angular-image-crop](https://github.com/andyshora/angular-image-crop) - A better way to crop images client-side using AngularJS - [Try it!](https://jsbin.com/fovovu/1/edit?js,output)
  * [compress.js](https://github.com/alextanhongpin/compress.js) - A simple JavaScript based client-side image compression algorithm - [Try it!](https://practical-easley-4e78c7.netlify.app/)
+ * [compress-image-to-kb](https://github.com/aa5747-star/compress-image-to-kb) - Compress an image to an exact target size in KB (binary search on JPEG quality), fully client-side - [Try it!](https://freeaiedits.com)
  * [Generative Artistry](https://github.com/tholman/generative-artistry)
  * [holder](https://github.com/imsky/holder) - Client-side image placeholders - [Try it!](http://holderjs.com/)
  * [Intense Images](https://github.com/tholman/intense-images) - A simple library to view large images up close using simple mouse interaction, and the full screen - [Try it!](http://tholman.com/intense-images) - A website for self coding generative art tutorials - [Try it!](https://generativeartistry.com/)
